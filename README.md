@@ -27,5 +27,4 @@ git clone https://github.com/andiehart/CMSE-202-Project-Credit-Default.git
 cd CMSE-202-Project-Credit-Default/
 pip install -r requirements.txt
 ```
-Jupyter Notebooks
-https://docs.conda.io/en/latest/
+Jupyter Notebooks can be run with Anaconda (learn more <a href="https://docs.conda.io/en/latest/">here</a>) or on a cloud instance
