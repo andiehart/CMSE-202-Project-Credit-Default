@@ -17,11 +17,10 @@ Joseph Wang - Logistic Regression Model, Conclusion
 ## Dataset
 Default of Credit Card Clients dataset from University of California, Irvine. Contains real data from 30,000 credit card clients in Taiwan.
 
-<<<<<<< HEAD
 <a href="https://archive.ics.uci.edu/dataset/350/defaultofcreditcardclients">Default of Credit Card Clients Dataset Link</a>
 
 Information about the dataset can be found in the ```dataset_info.names``` file.
-=======
+
 ### Description
 The dataset used for this project was the Default of Credit Card Clients dataset from the UCI Machine Learning Repository. The dataset contained variables and information of 30,000 clients in Taiwan. There were variables about demographics, credit limit, payment history, bill statement and payment amounts, and whether the client defaulted.
 
@@ -30,8 +29,6 @@ The following two files were used in this project:
 - ```dataset_info.names```
 
 The ```.csv``` file contains the dataset. The ```.names``` file describes the dataset by providing information about its source, attributes, and values. The original dataset is found here: <a href="https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients">UCI Default of Credit Card Clients</a>
-
->>>>>>> Edit
 
 ## Installation
 Clone the repository and install dependencies
