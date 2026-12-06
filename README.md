@@ -40,4 +40,6 @@ pip install -r requirements.txt
 ```
 ## Usage
 Refer to the <a href="https://jupyterhub.readthedocs.io/en/stable/tutorial/quickstart.html">quickstart</a> to install JupyterHub<br>
-Jupyter Notebooks can be run with Anaconda (learn more <a href="https://docs.conda.io/en/latest/">here</a>) or on a cloud instance
+Jupyter Notebooks can be run with Anaconda (learn more <a href="https://docs.conda.io/en/latest/">here</a>) or on a cloud instance.
+
+The project notebook is run by running each Python cell in order from top to bottom.
